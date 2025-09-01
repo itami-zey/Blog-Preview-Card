@@ -1,0 +1,72 @@
+body {
+	font-size:16px;
+	background-color:hsl(47, 88%, 63%);
+	font-family:"Figtree", sans-serif;
+	color:hsl(0, 0%, 7%);
+	width:auto;
+	min-height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	overflow-y:hidden;
+}
+.container {
+	background-color:white;
+	border-radius:25px;
+	width:90%;
+	max-width:400px;
+	padding:20px;
+	border:2px solid black;
+	box-shadow:10px 10px 5px black;
+	display:flex;
+	flex-direction:column;
+	gap:5px;
+	margin:auto 20px;
+}
+.image1 {
+	width:100%;
+	height:auto;
+	border-radius:15px;
+}
+.avatar {
+	width:30px;
+	height:30px;
+	margin-top:10px;
+}
+.current {
+	font-weight:bold;
+	background-color:hsl(47, 88%, 63%);
+	padding:5px;
+	border-radius:5px;
+	width:fit-content;
+	margin-top:20px;
+}
+.name {
+	font-weight:bold;
+}
+.description {
+	color:hsl(0, 0%, 42%);
+}
+h2 {
+	color:hsl(0, 0%, 7%);
+}
+.profile {
+	gap:10px;
+	display:flex;
+}
+@media (min-width: 768px) {
+  .container {
+    padding: 30px;
+	width:350px;
+    max-width: 450px;
+	gap:0;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+}
